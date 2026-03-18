@@ -1,0 +1,213 @@
+{
+  "guild": {
+    "id": "602204483728179223",
+    "name": "Pemuda Santun",
+    "iconUrl": "https://cdn.discordapp.com/icons/602204483728179223/313698016032e9410f454d16ba1b8d36.png?size=512"
+  },
+  "channel": {
+    "id": "726397268751810611",
+    "type": "GuildTextChat",
+    "categoryId": "602204483728179225",
+    "category": "Text Channels",
+    "name": "shitposting",
+    "topic": null
+  },
+  "dateRange": {
+    "after": null,
+    "before": null
+  },
+  "exportedAt": "2026-03-05T10:29:50.8874591+07:00",
+  "messages": [
+    {
+      "id": "726397319527923743",
+      "type": "Default",
+      "timestamp": "2020-06-27T18:23:36.785+07:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "",
+      "author": {
+        "id": "301015442598789120",
+        "name": "roseking27",
+        "discriminator": "0000",
+        "nickname": "Bandar Pelacur",
+        "color": "#2ECC71",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "704008898159575122",
+            "name": "Lord Discrot",
+            "color": "#2ECC71",
+            "position": 1
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/301015442598789120/20d83c2d88b6a40ada27b771bd212e49.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "726397319624261693",
+          "url": "https://cdn.discordapp.com/attachments/726397268751810611/726397319624261693/Ebci-SSUEAA1miF.png?ex=69aa1078&is=69a8bef8&hm=c77aeaccfed2a94ddaaba05c7d24f383e1611243351f94484790e9488506395d&",
+          "fileName": "Ebci-SSUEAA1miF.png",
+          "fileSizeBytes": 569753
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "758932285658759168",
+      "type": "Default",
+      "timestamp": "2020-09-25T13:05:57.181+07:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "",
+      "author": {
+        "id": "190062042718142465",
+        "name": "marryj",
+        "discriminator": "0000",
+        "nickname": "Mentai Scam",
+        "color": "#206694",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "704008579979542538",
+            "name": "Admin Warnet",
+            "color": "#206694",
+            "position": 2
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/190062042718142465/a61f184e7a27540d1442a438fabf29e8.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "758932284153266206",
+          "url": "https://cdn.discordapp.com/attachments/726397268751810611/758932284153266206/Record_2020-09-24-18-30-11.mp4?ex=69a9c604&is=69a87484&hm=f8c86f5f163ee2cf4a911f98e46702920affa0983e21d341a5922167bc779f88&",
+          "fileName": "Record_2020-09-24-18-30-11.mp4",
+          "fileSizeBytes": 3431388
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "778245536088195074",
+      "type": "Default",
+      "timestamp": "2020-11-17T20:09:54.906+07:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "https://cdn.discordapp.com/attachments/665310095504048189/778014452532248596/Lifepoints.mp4",
+      "author": {
+        "id": "603272589489602562",
+        "name": "crynt",
+        "discriminator": "0000",
+        "nickname": "Jual Memek",
+        "color": "#206694",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "704008579979542538",
+            "name": "Admin Warnet",
+            "color": "#206694",
+            "position": 2
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/603272589489602562/a11be19615b159509eb49575230c6b45.png?size=512"
+      },
+      "attachments": [],
+      "embeds": [
+        {
+          "title": "",
+          "url": "https://cdn.discordapp.com/attachments/665310095504048189/778014452532248596/Lifepoints.mp4",
+          "timestamp": null,
+          "description": "",
+          "video": {
+            "url": "https://media.discordapp.net/attachments/665310095504048189/778014452532248596/Lifepoints.mp4?ex=69a9faec&is=69a8a96c&hm=7e771eaa38a658ccf9b6e465333c5c87fcb1056a92bb523de2c7cd808c0d5837&",
+            "canonicalUrl": "https://cdn.discordapp.com/attachments/665310095504048189/778014452532248596/Lifepoints.mp4?ex=69a9faec&is=69a8a96c&hm=7e771eaa38a658ccf9b6e465333c5c87fcb1056a92bb523de2c7cd808c0d5837&",
+            "width": 400,
+            "height": 298
+          },
+          "images": [],
+          "fields": [],
+          "inlineEmojis": []
+        }
+      ],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "896007262269743144",
+      "type": "Default",
+      "timestamp": "2021-10-08T19:12:58.335+07:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "",
+      "author": {
+        "id": "185176230847315971",
+        "name": ".raincember.",
+        "discriminator": "0000",
+        "nickname": "Kang Ayam",
+        "color": null,
+        "isBot": false,
+        "roles": [],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/185176230847315971/34bf67c8da4b0660f31887dd86f11093.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "896007261779021824",
+          "url": "https://cdn.discordapp.com/attachments/726397268751810611/896007261779021824/20211008_191252.jpg?ex=69aa1c0a&is=69a8ca8a&hm=6b849a6ed07c284bb3449f4890bc5ccfabab10759797fb65c8055956b7d245ba&",
+          "fileName": "20211008_191252.jpg",
+          "fileSizeBytes": 2310385
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "896007622707273758",
+      "type": "Default",
+      "timestamp": "2021-10-08T19:14:24.27+07:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "",
+      "author": {
+        "id": "185176230847315971",
+        "name": ".raincember.",
+        "discriminator": "0000",
+        "nickname": "Kang Ayam",
+        "color": null,
+        "isBot": false,
+        "roles": [],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/185176230847315971/34bf67c8da4b0660f31887dd86f11093.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "896007622191366204",
+          "url": "https://cdn.discordapp.com/attachments/726397268751810611/896007622191366204/20211008_191419.jpg?ex=69aa1c60&is=69a8cae0&hm=5ea7e31acb885ba2925f17a1a05638b8d9adc13a046376a2b3ea7adb76d2b302&",
+          "fileName": "20211008_191419.jpg",
+          "fileSizeBytes": 2581550
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    }
+  ],
+  "messageCount": 5
+}
